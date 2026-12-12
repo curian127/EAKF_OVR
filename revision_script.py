@@ -12,7 +12,7 @@ import os
 import time as timeTT
 import random
 random.seed(354)
-case_dir = "/Users/shenzheqi/test_python_local/EAKF_TVR_LOC/"
+case_dir = "./"
 
 if not os.path.exists(case_dir+'DATA'):
     os.makedirs(case_dir+'DATA')

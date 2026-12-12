@@ -1,0 +1,14 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Experiment results and rendered figures
+output/
+figure/
+
+# macOS
+.DS_Store
+
+# The paper PDF is kept locally but is not published from this repository.
+*.pdf
+</content>
