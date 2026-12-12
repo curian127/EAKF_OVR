@@ -1,0 +1,7 @@
+numpy>=1.24
+matplotlib>=3.7
+
+# Only the violin panels of figures 3 and 5 need these; everything else runs
+# without them.
+pandas>=2.0
+seaborn>=0.13
